@@ -2,7 +2,7 @@
 
 <img src="assets/gifMidori.gif" alt="Midori" width="800"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=50&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=I'm+Finsa+Kusuma+Putra;Linux+%26+DevOps+Enthusiast;Building+Reliable+Systems+with+Python;Target:+Tech+Industry+in+Japan" />
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=50&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=I'm+Finsa+Kusuma+Putra;Linux+%26+SysAdmin+Enthusiast;Future+DevOps+Enthusiast;Building+Reliable+Systems+with+Python" />
 
 <img src="https://github.com/Finsa-SC/Finsa-SC/blob/output/github-snake-dark.svg"/>
 
@@ -14,8 +14,8 @@
 
 ---
 
-## Automation Engineer & Systems Enthusiast
-Passionate about bridging software development, infrastructure automation, and robust system administration. Focused on building reliable workflows, scripting system operations, and exploring secure Linux environments.
+## Student SysAdmin & Future DevOps Enthusiast
+A student enthusiast focused on **Linux system administration** first as the foundation before moving deeper into **DevOps** and infrastructure automation. Enjoy exploring how operating systems work internally, managing services, and scripting reliable workflows.
 
 ---
 
@@ -67,11 +67,11 @@ Passionate about bridging software development, infrastructure automation, and r
 
 # About Me
 
-I'm a student focused on **Linux system administration, DevOps practices, and infrastructure automation**.
+I'm a student enthusiast building a strong foundation in **Linux system administration** first, before stepping further into **DevOps practices** and infrastructure automation.
 
-I enjoy understanding how systems work internally before automating them. My learning focuses on building a strong foundation in operating systems, process management, networking, scripting, software packaging, and deployment.
+I enjoy understanding how systems work internally before automating them. My learning focuses on operating systems, process management, networking, scripting, software packaging, and deployment—with a long-term goal of growing into the tech and DevOps space in Japan.
 
-My long-term goal is to work as a **DevOps Engineer in Japan**.
+> **Other / Non-Work Repositories:** Some repositories that are unrelated to my main work/career track are kept or worked on at **[github.com/falXks](https://github.com/falXks)** if you want to take a look.
 
 ---
 
@@ -84,7 +84,7 @@ My long-term goal is to work as a **DevOps Engineer in Japan**.
 - Infrastructure Automation
 - Python Packaging & Distribution
 - CI/CD
-- DevOps Fundamentals
+- SysAdmin & DevOps Fundamentals
 
 ---
 
@@ -111,6 +111,21 @@ I also publish reusable Python packages through **PyPI**, turning some of my pro
 [PyPI →](https://pypi.org/project/file-backuper/)
 
 More packages will be added as I build and release new tools.
+
+---
+
+# Statistics
+
+<div align="center">
+  <img src="https://github-contributor-stats.vercel.app/api?username=Finsa-SC&limit=5&theme=tokyonight&hide_border=true" />
+  <br><br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Finsa-SC&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <br><br>
+  <img src="https://github-readme-stats.vercel.app/api?username=Finsa-SC&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <br><br>
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Finsa-SC&repo=backup-service&theme=tokyonight&hide_border=true" alt="Top Repo 1" />
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Finsa-SC&repo=git-version-sync&theme=tokyonight&hide_border=true" alt="Top Repo 2" />
+</div>
 
 ---
 
