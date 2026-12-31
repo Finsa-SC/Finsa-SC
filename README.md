@@ -1,164 +1,144 @@
-<div align="center">
+# Hi, I'm Finsa Kusuma Putra 👋
 
-<img src="assets/gifMidori.gif" alt="Midori" width="800"/>
-
-<img src="https://readme-typing-svg.demolab.com?font=VT323&size=50&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=I'm+Finsa+Kusuma+Putra;Linux+%26+SysAdmin+Enthusiast;Future+DevOps+Enthusiast;Building+Reliable+Systems+with+Python" />
-
-<img src="https://github.com/Finsa-SC/Finsa-SC/blob/output/github-snake-dark.svg"/>
-
-# Hi there, I'm Finsa Kusuma Putra 👋
-
-*"Understanding systems before automating them."*
-
-</div>
-
----
-
-## Student SysAdmin & Future DevOps Enthusiast
-A student enthusiast focused on **Linux system administration** first as the foundation before moving deeper into **DevOps** and infrastructure automation. Enjoy exploring how operating systems work internally, managing services, and scripting reliable workflows.
-
----
-
-## What I Do Day-to-Day
-- ⚙️ **Infrastructure & Automation:** Building custom automation scripts, managing background daemons, and streamlining deployment workflows.
-- 🐧 **Linux & System Administration:** Operating, configuring, and fine-tuning Linux environments (Arch/Kali/Debian), managing system services, and local DNS/network routing.
-- 🛠 **Tooling & Scripting:** Developing CLI utilities and automation scripts using Python and Bash to eliminate repetitive tasks.
-- 🔒 **Secure Infrastructure:** Applying security best practices to server environments, monitoring logs, and analyzing system behavior.
-
----
-
-## Tech Stack & Tools
-
-#### 🐧 OS & Environments:
-<p>
-  <img src="https://img.shields.io/badge/Arch%20Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kali-linux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Systemd-E6E6E6?style=for-the-badge&logo=gnu&logoColor=black" />
+<p align="center">
+  <img src="https://media.tenor.com/2roX3uxz_68AAAAC/midoriya-izuku.gif" width="180" alt="Midoriya Izuku">
 </p>
 
-#### ⚙️ Automation & Scripting:
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Linux+System+Administrator;Infrastructure+%26+Automation;Kubernetes+%26+Homelab+Enthusiast;Future+DevOps+Engineer" alt="Typing SVG">
 </p>
 
-#### 🌐 Networking & Services:
-<p>
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/TCP%2FBIP-00599C?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/DNS-000000?style=for-the-badge&logo=cloudflare&logoColor=white" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Finsa-SC/Finsa-SC/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake">
 </p>
 
-#### 📦 Containerization & Tools:
-<p>
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyPI-3776AB?style=for-the-badge&logo=pypi&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyCharm-000000?style=for-the-badge&logo=pycharm&logoColor=white" />
-  <img src="https://img.shields.io/badge/uv-261230?style=for-the-badge&logo=python&logoColor=DE5FE9" />
+<p align="center">
+  Learning, building, breaking, and understanding how systems work.
 </p>
 
-<br>
+---
+
+## About Me
+
+I'm a student interested in Linux, system administration, infrastructure, and automation.
+
+My current career goal is to become a **Linux System Administrator** first, building a solid foundation in operating systems, networking, server management, and infrastructure. From there, I want to grow into a **DevOps Engineer**.
+
+I enjoy working with Linux systems, building homelab infrastructure, automating repetitive tasks, and understanding what happens behind the scenes.
+
+## What I Work With
+
+### Linux & System Administration
+- Linux system administration and configuration.
+- Managing users, permissions, services, and processes.
+- SSH access and remote server management.
+- Networking fundamentals, DNS, and TCP/IP.
+- Firewall configuration using UFW.
+- Troubleshooting and system monitoring.
+
+### Infrastructure & Virtualization
+- Proxmox VE for virtualization and VM management.
+- Terraform for infrastructure provisioning and VM creation.
+- K3s for running Kubernetes workloads in my homelab.
+- Managing services and applications through Kubernetes.
+
+### Automation & Development
+- Ansible for configuring and managing multiple servers.
+- Python and Bash for scripting and automation.
+- Git and GitHub for version control.
+- Docker and container technologies.
+- Building and maintaining small tools and projects.
+
+## Tech Stack
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,arch,debian,ubuntu,bash,python,ansible,terraform,docker,kubernetes,git,github,githubactions" alt="Tech stack">
+</p>
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Proxmox-VE-E57000?style=for-the-badge&logo=proxmox&logoColor=white" alt="Proxmox VE">
+  <img src="https://img.shields.io/badge/K3s-Kubernetes-FFC61C?style=for-the-badge&logo=k3s&logoColor=black" alt="K3s">
+  <img src="https://img.shields.io/badge/UFW-Firewall-333333?style=for-the-badge" alt="UFW">
+  <img src="https://img.shields.io/badge/OpenSSH-Remote_Access-222222?style=for-the-badge&logo=openssh&logoColor=white" alt="OpenSSH">
+  <img src="https://img.shields.io/badge/TCP%2FIP-Networking-blue?style=for-the-badge" alt="TCP/IP">
+  <img src="https://img.shields.io/badge/DNS-Networking-4285F4?style=for-the-badge" alt="DNS">
+</p>
+
+## Homelab & Infrastructure
+
+My homelab is where I put my Linux and infrastructure knowledge into practice.
+
+| Technology | How I Use It |
+|---|---|
+| Proxmox VE | Virtualization and VM management |
+| K3s | Running Kubernetes workloads and hosting services |
+| Kubernetes | Container orchestration and workload management |
+| Terraform | Provisioning infrastructure and virtual machines |
+| Ansible | Configuring and managing multiple servers |
+| UFW | Managing host firewall rules |
+| SSH | Secure remote server administration |
+
+My domain and hosted services run on my K3s cluster, rather than being deployed directly through Docker.
+
+## Featured Projects
+
+### [APTmizer](https://github.com/Finsa-SC/aptmizer)
+A Debian and Ubuntu APT mirror benchmarking tool that measures mirror performance and helps identify suitable package repositories.
+
+### [Backup Service](https://github.com/Finsa-SC/backup-service)
+A backup utility designed to simplify and automate file backup workflows.
+
+### [Git Version Sync](https://github.com/Finsa-SC/git-version-sync)
+A tool for keeping project version information synchronized with Git.
+
+## Current Learning Path
+
+- **Linux System Administration:** systemd, Bash, users and permissions, storage, SSH, firewall, and troubleshooting.
+- **Networking & Server Management:** TCP/IP, DNS, routing, network services, and remote administration.
+- **Infrastructure Management:** Proxmox VE, Terraform, Ansible, and virtualization.
+- **Container Orchestration:** Kubernetes, K3s, deployments, services, and cluster management.
+- **DevOps Practices:** CI/CD, deployment automation, monitoring, and infrastructure as code.
+
+## GitHub Statistics
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Finsa-SC&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats">
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Finsa-SC&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages">
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Finsa-SC&theme=tokyonight&hide_border=true" alt="GitHub streak">
+</p>
+
+## My Philosophy
+
+> Understand the system, not just the commands.
+
+I believe good system administration comes from understanding how things work, why they work, and how to troubleshoot them when they don't.
+
+## Connect With Me
+
+<p align="left">
+  <a href="https://github.com/Finsa-SC">
+    <img src="https://img.shields.io/badge/GitHub-Finsa--SC-181717?style=for-the-badge&logo=github" alt="GitHub">
+  </a>
+  <a href="https://www.linkedin.com/in/finsa-kusuma-putra-63113a334/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
+  <a href="mailto:finsakusumaputra@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  </a>
+  <a href="https://www.instagram.com/finsa080200/">
+    <img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+  </a>
+</p>
 
 ---
 
-# About Me
+<p align="center">
+  Thanks for stopping by! 🚀
+</p>
 
-I'm a student enthusiast building a strong foundation in **Linux system administration** first, before stepping further into **DevOps practices** and infrastructure automation.
-
-I enjoy understanding how systems work internally before automating them. My learning focuses on operating systems, process management, networking, scripting, software packaging, and deployment—with a long-term goal of growing into the tech and DevOps space in Japan.
-
-> **Other / Non-Work Repositories:** Some repositories that are unrelated to my main work/career track are kept or worked on at **[github.com/falXks](https://github.com/falXks)** if you want to take a look.
-
----
-
-# Current Focus
-
-- Linux Internals & System Administration
-- Bash Scripting
-- Python CLI Development
-- systemd & journald
-- Infrastructure Automation
-- Python Packaging & Distribution
-- CI/CD
-- SysAdmin & DevOps Fundamentals
-
----
-
-# Projects
-
-### Backup Service
-A Python-based backup utility designed to integrate with Linux systems and systemd.  
-[Repository →](https://github.com/Finsa-SC/backup-service)
-
-### Git Version Sync
-A CLI tool to seamlessly synchronize, bump, and manage project versions with Git tags across multiple config formats.  
-[Repository →](https://github.com/Finsa-SC/git-version-sync)
-
-### More Projects
-I build projects mainly to explore Linux, automation, infrastructure, and software engineering concepts.  
-[View all repositories →](https://github.com/Finsa-SC?tab=repositories)
-
----
-
-# Python Modules
-
-I also publish reusable Python packages through **PyPI**, turning some of my projects and tools into installable packages.
-
-[PyPI →](https://pypi.org/project/file-backuper/)
-
-More packages will be added as I build and release new tools.
-
----
-
-# Statistics
-
-<div align="center">
-  <img src="https://github-contributor-stats.vercel.app/api?username=Finsa-SC&limit=5&theme=tokyonight&hide_border=true" />
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Finsa-SC&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api?username=Finsa-SC&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <br><br>
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Finsa-SC&repo=backup-service&theme=tokyonight&hide_border=true" alt="Top Repo 1" />
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Finsa-SC&repo=git-version-sync&theme=tokyonight&hide_border=true" alt="Top Repo 2" />
-</div>
-
----
-
-# Philosophy
-
-> *"I don't just want things to work.*
->
-> *I want to understand why they work,*
->
-> *how they fail,*
->
-> *and how to make them reliable."*
-
----
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/finsa-kusuma-putra-63113a334/">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:finsakusumaputra@gmail.com">
-<img src="https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white"/>
-</a>
-
-<a href="https://www.instagram.com/finsa080200/">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=flat&logo=instagram&logoColor=white"/>
-</a>
-
-<sub>Always learning. Always building.</sub>
-
-<br><br>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=100&section=footer&animation=fadeIn" width="100%"/>
-
-</div>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8aadf4,100:24273a&height=120&section=footer" />
+</p>
