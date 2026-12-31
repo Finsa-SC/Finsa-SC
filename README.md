@@ -1,20 +1,18 @@
-# Hi, I'm Finsa Kusuma Putra 👋
+<div align="center">
 
-<p align="center">
-  <img src="https://media.tenor.com/2roX3uxz_68AAAAC/midoriya-izuku.gif" width="180" alt="Midoriya Izuku">
-</p>
+<img src="assets/gifMidori.gif" alt="Midori" width="800"/>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Linux+System+Administrator;Infrastructure+%26+Automation;Kubernetes+%26+Homelab+Enthusiast;Future+DevOps+Engineer" alt="Typing SVG">
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=VT323&size=50&duration=3000&pause=1000&color=00FFFF&center=true&vCenter=true&width=900&lines=I'm+Finsa+Kusuma+Putra;Linux+%26+SysAdmin+Enthusiast;Future+DevOps+Enthusiast;Building+Reliable+Systems+with+Python" />
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Finsa-SC/Finsa-SC/output/github-contribution-grid-snake.svg" alt="GitHub contribution snake">
-</p>
+<img src="https://github.com/Finsa-SC/Finsa-SC/blob/output/github-snake-dark.svg"/>
+
+# Hi there, I'm Finsa Kusuma Putra 👋
 
 <p align="center">
   Learning, building, breaking, and understanding how systems work.
 </p>
+
+</div>
 
 ---
 
